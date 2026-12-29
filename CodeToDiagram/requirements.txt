@@ -1,0 +1,6 @@
+Pillow>=10.0
+tree-sitter
+tree-sitter-cpp
+tree-sitter-c
+tree-sitter-python
+tree-sitter-java
