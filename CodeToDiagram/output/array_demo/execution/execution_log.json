@@ -1,0 +1,730 @@
+{
+  "created_at": "2026-12-29T10:29:33+00:00",
+  "step_count": 27,
+  "steps": [
+    {
+      "number": 1,
+      "line": 5,
+      "kind": "array_initialization",
+      "code": "int a[5] = {4, 2, 7, 1, 3};",
+      "explanation": "Initialize array a with 5 elements.",
+      "variables": {},
+      "output": "",
+      "decision": "",
+      "elapsed_seconds": 0.35,
+      "arrays": {
+        "a": [
+          4,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 5
+      },
+      "image": "output/array_demo/execution/frames/step_001_t000.35s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 2,
+      "line": 6,
+      "kind": "assignment",
+      "code": "int n = 5;",
+      "explanation": "Create variable n and assign 5.",
+      "variables": {
+        "n": 5
+      },
+      "output": "",
+      "decision": "",
+      "elapsed_seconds": 0.7,
+      "arrays": {
+        "a": [
+          4,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_002_t000.70s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 3,
+      "line": 8,
+      "kind": "initialization",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Initialize loop: int i = 0.",
+      "variables": {
+        "n": 5,
+        "i": 0
+      },
+      "output": "",
+      "decision": "",
+      "elapsed_seconds": 1.0499999999999998,
+      "arrays": {
+        "a": [
+          4,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_003_t001.05s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 4,
+      "line": 8,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 1.",
+      "variables": {
+        "n": 5,
+        "i": 0
+      },
+      "output": "",
+      "decision": "TRUE",
+      "elapsed_seconds": 1.4,
+      "arrays": {
+        "a": [
+          4,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_004_t001.40s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 5,
+      "line": 9,
+      "kind": "condition",
+      "code": "if (a[i] > 3) {",
+      "explanation": "Evaluate a[i] > 3. Result: TRUE.",
+      "variables": {
+        "n": 5,
+        "i": 0
+      },
+      "output": "",
+      "decision": "TRUE",
+      "elapsed_seconds": 1.75,
+      "arrays": {
+        "a": [
+          4,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 0
+      },
+      "image": "output/array_demo/execution/frames/step_005_t001.75s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 6,
+      "line": 10,
+      "kind": "array_update",
+      "code": "a[i] = a[i] - 1;",
+      "explanation": "Update a[0] to 3.",
+      "variables": {
+        "n": 5,
+        "i": 0
+      },
+      "output": "",
+      "decision": "",
+      "elapsed_seconds": 2.1,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 0
+      },
+      "image": "output/array_demo/execution/frames/step_006_t002.10s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 7,
+      "line": 12,
+      "kind": "output",
+      "code": "cout << a[i] << \" \";",
+      "explanation": "Write '3 ' to standard output.",
+      "variables": {
+        "n": 5,
+        "i": 0
+      },
+      "output": "3 ",
+      "decision": "",
+      "elapsed_seconds": 2.45,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 0
+      },
+      "image": "output/array_demo/execution/frames/step_007_t002.45s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 8,
+      "line": 8,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 5,
+        "i": 1
+      },
+      "output": "3 ",
+      "decision": "",
+      "elapsed_seconds": 2.8000000000000003,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_008_t002.80s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 9,
+      "line": 8,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 2.",
+      "variables": {
+        "n": 5,
+        "i": 1
+      },
+      "output": "3 ",
+      "decision": "TRUE",
+      "elapsed_seconds": 3.1500000000000004,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_009_t003.15s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 10,
+      "line": 9,
+      "kind": "condition",
+      "code": "if (a[i] > 3) {",
+      "explanation": "Evaluate a[i] > 3. Result: FALSE.",
+      "variables": {
+        "n": 5,
+        "i": 1
+      },
+      "output": "3 ",
+      "decision": "FALSE",
+      "elapsed_seconds": 3.5000000000000004,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 1
+      },
+      "image": "output/array_demo/execution/frames/step_010_t003.50s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 11,
+      "line": 12,
+      "kind": "output",
+      "code": "cout << a[i] << \" \";",
+      "explanation": "Write '2 ' to standard output.",
+      "variables": {
+        "n": 5,
+        "i": 1
+      },
+      "output": "3 2 ",
+      "decision": "",
+      "elapsed_seconds": 3.8500000000000005,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 1
+      },
+      "image": "output/array_demo/execution/frames/step_011_t003.85s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 12,
+      "line": 8,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 5,
+        "i": 2
+      },
+      "output": "3 2 ",
+      "decision": "",
+      "elapsed_seconds": 4.2,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_012_t004.20s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 13,
+      "line": 8,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 3.",
+      "variables": {
+        "n": 5,
+        "i": 2
+      },
+      "output": "3 2 ",
+      "decision": "TRUE",
+      "elapsed_seconds": 4.55,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_013_t004.55s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 14,
+      "line": 9,
+      "kind": "condition",
+      "code": "if (a[i] > 3) {",
+      "explanation": "Evaluate a[i] > 3. Result: TRUE.",
+      "variables": {
+        "n": 5,
+        "i": 2
+      },
+      "output": "3 2 ",
+      "decision": "TRUE",
+      "elapsed_seconds": 4.8999999999999995,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          7,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 2
+      },
+      "image": "output/array_demo/execution/frames/step_014_t004.90s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 15,
+      "line": 10,
+      "kind": "array_update",
+      "code": "a[i] = a[i] - 1;",
+      "explanation": "Update a[2] to 6.",
+      "variables": {
+        "n": 5,
+        "i": 2
+      },
+      "output": "3 2 ",
+      "decision": "",
+      "elapsed_seconds": 5.249999999999999,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 2
+      },
+      "image": "output/array_demo/execution/frames/step_015_t005.25s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 16,
+      "line": 12,
+      "kind": "output",
+      "code": "cout << a[i] << \" \";",
+      "explanation": "Write '6 ' to standard output.",
+      "variables": {
+        "n": 5,
+        "i": 2
+      },
+      "output": "3 2 6 ",
+      "decision": "",
+      "elapsed_seconds": 5.599999999999999,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 2
+      },
+      "image": "output/array_demo/execution/frames/step_016_t005.60s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 17,
+      "line": 8,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 5,
+        "i": 3
+      },
+      "output": "3 2 6 ",
+      "decision": "",
+      "elapsed_seconds": 5.949999999999998,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_017_t005.95s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 18,
+      "line": 8,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 4.",
+      "variables": {
+        "n": 5,
+        "i": 3
+      },
+      "output": "3 2 6 ",
+      "decision": "TRUE",
+      "elapsed_seconds": 6.299999999999998,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_018_t006.30s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 19,
+      "line": 9,
+      "kind": "condition",
+      "code": "if (a[i] > 3) {",
+      "explanation": "Evaluate a[i] > 3. Result: FALSE.",
+      "variables": {
+        "n": 5,
+        "i": 3
+      },
+      "output": "3 2 6 ",
+      "decision": "FALSE",
+      "elapsed_seconds": 6.649999999999998,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 3
+      },
+      "image": "output/array_demo/execution/frames/step_019_t006.65s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 20,
+      "line": 12,
+      "kind": "output",
+      "code": "cout << a[i] << \" \";",
+      "explanation": "Write '1 ' to standard output.",
+      "variables": {
+        "n": 5,
+        "i": 3
+      },
+      "output": "3 2 6 1 ",
+      "decision": "",
+      "elapsed_seconds": 6.999999999999997,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 3
+      },
+      "image": "output/array_demo/execution/frames/step_020_t007.00s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 21,
+      "line": 8,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 5,
+        "i": 4
+      },
+      "output": "3 2 6 1 ",
+      "decision": "",
+      "elapsed_seconds": 7.349999999999997,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_021_t007.35s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 22,
+      "line": 8,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 5.",
+      "variables": {
+        "n": 5,
+        "i": 4
+      },
+      "output": "3 2 6 1 ",
+      "decision": "TRUE",
+      "elapsed_seconds": 7.699999999999997,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_022_t007.70s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 23,
+      "line": 9,
+      "kind": "condition",
+      "code": "if (a[i] > 3) {",
+      "explanation": "Evaluate a[i] > 3. Result: FALSE.",
+      "variables": {
+        "n": 5,
+        "i": 4
+      },
+      "output": "3 2 6 1 ",
+      "decision": "FALSE",
+      "elapsed_seconds": 8.049999999999997,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 4
+      },
+      "image": "output/array_demo/execution/frames/step_023_t008.05s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 24,
+      "line": 12,
+      "kind": "output",
+      "code": "cout << a[i] << \" \";",
+      "explanation": "Write '3 ' to standard output.",
+      "variables": {
+        "n": 5,
+        "i": 4
+      },
+      "output": "3 2 6 1 3 ",
+      "decision": "",
+      "elapsed_seconds": 8.399999999999997,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {
+        "a": 4
+      },
+      "image": "output/array_demo/execution/frames/step_024_t008.40s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 25,
+      "line": 8,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 5,
+        "i": 5
+      },
+      "output": "3 2 6 1 3 ",
+      "decision": "",
+      "elapsed_seconds": 8.749999999999996,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_025_t008.75s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 26,
+      "line": 8,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: FALSE. Exit loop.",
+      "variables": {
+        "n": 5,
+        "i": 5
+      },
+      "output": "3 2 6 1 3 ",
+      "decision": "FALSE",
+      "elapsed_seconds": 9.099999999999996,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_026_t009.10s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    },
+    {
+      "number": 27,
+      "line": 15,
+      "kind": "return",
+      "code": "return 0;",
+      "explanation": "Return from the current function; execution ends.",
+      "variables": {
+        "n": 5,
+        "i": 5
+      },
+      "output": "3 2 6 1 3 ",
+      "decision": "RETURN",
+      "elapsed_seconds": 9.449999999999996,
+      "arrays": {
+        "a": [
+          3,
+          2,
+          6,
+          1,
+          3
+        ]
+      },
+      "array_focus": {},
+      "image": "output/array_demo/execution/frames/step_027_t009.45s.png",
+      "timestamp": "2026-12-29T10:29:33+00:00"
+    }
+  ]
+}

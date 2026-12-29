@@ -1,0 +1,507 @@
+{
+  "created_at": "2026-12-29T10:29:41+00:00",
+  "step_count": 28,
+  "steps": [
+    {
+      "number": 1,
+      "line": 5,
+      "kind": "assignment",
+      "code": "int n = 10;",
+      "explanation": "Create variable n and assign 10.",
+      "variables": {
+        "n": 10
+      },
+      "output": "",
+      "decision": "",
+      "elapsed_seconds": 0.35,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_001_t000.35s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 2,
+      "line": 7,
+      "kind": "condition",
+      "code": "if (n > 0) {",
+      "explanation": "Evaluate n > 0. Result: TRUE.",
+      "variables": {
+        "n": 10
+      },
+      "output": "",
+      "decision": "TRUE",
+      "elapsed_seconds": 0.7,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_002_t000.70s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 3,
+      "line": 8,
+      "kind": "output",
+      "code": "cout << \"Positive\";",
+      "explanation": "Write 'Positive' to standard output.",
+      "variables": {
+        "n": 10
+      },
+      "output": "Positive",
+      "decision": "",
+      "elapsed_seconds": 1.0499999999999998,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_003_t001.05s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 4,
+      "line": 10,
+      "kind": "initialization",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Initialize loop: int i = 0.",
+      "variables": {
+        "n": 10,
+        "i": 0
+      },
+      "output": "Positive",
+      "decision": "",
+      "elapsed_seconds": 1.4,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_004_t001.40s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 5,
+      "line": 10,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 1.",
+      "variables": {
+        "n": 10,
+        "i": 0
+      },
+      "output": "Positive",
+      "decision": "TRUE",
+      "elapsed_seconds": 1.75,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_005_t001.75s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 6,
+      "line": 11,
+      "kind": "condition",
+      "code": "if (i == 5) {",
+      "explanation": "Evaluate i == 5. Result: FALSE.",
+      "variables": {
+        "n": 10,
+        "i": 0
+      },
+      "output": "Positive",
+      "decision": "FALSE",
+      "elapsed_seconds": 2.1,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_006_t002.10s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 7,
+      "line": 14,
+      "kind": "output",
+      "code": "cout << i;",
+      "explanation": "Write '0' to standard output.",
+      "variables": {
+        "n": 10,
+        "i": 0
+      },
+      "output": "Positive0",
+      "decision": "",
+      "elapsed_seconds": 2.45,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_007_t002.45s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 8,
+      "line": 10,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 10,
+        "i": 1
+      },
+      "output": "Positive0",
+      "decision": "",
+      "elapsed_seconds": 2.8000000000000003,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_008_t002.80s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 9,
+      "line": 10,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 2.",
+      "variables": {
+        "n": 10,
+        "i": 1
+      },
+      "output": "Positive0",
+      "decision": "TRUE",
+      "elapsed_seconds": 3.1500000000000004,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_009_t003.15s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 10,
+      "line": 11,
+      "kind": "condition",
+      "code": "if (i == 5) {",
+      "explanation": "Evaluate i == 5. Result: FALSE.",
+      "variables": {
+        "n": 10,
+        "i": 1
+      },
+      "output": "Positive0",
+      "decision": "FALSE",
+      "elapsed_seconds": 3.5000000000000004,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_010_t003.50s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 11,
+      "line": 14,
+      "kind": "output",
+      "code": "cout << i;",
+      "explanation": "Write '1' to standard output.",
+      "variables": {
+        "n": 10,
+        "i": 1
+      },
+      "output": "Positive01",
+      "decision": "",
+      "elapsed_seconds": 3.8500000000000005,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_011_t003.85s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 12,
+      "line": 10,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 10,
+        "i": 2
+      },
+      "output": "Positive01",
+      "decision": "",
+      "elapsed_seconds": 4.2,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_012_t004.20s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 13,
+      "line": 10,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 3.",
+      "variables": {
+        "n": 10,
+        "i": 2
+      },
+      "output": "Positive01",
+      "decision": "TRUE",
+      "elapsed_seconds": 4.55,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_013_t004.55s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 14,
+      "line": 11,
+      "kind": "condition",
+      "code": "if (i == 5) {",
+      "explanation": "Evaluate i == 5. Result: FALSE.",
+      "variables": {
+        "n": 10,
+        "i": 2
+      },
+      "output": "Positive01",
+      "decision": "FALSE",
+      "elapsed_seconds": 4.8999999999999995,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_014_t004.90s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 15,
+      "line": 14,
+      "kind": "output",
+      "code": "cout << i;",
+      "explanation": "Write '2' to standard output.",
+      "variables": {
+        "n": 10,
+        "i": 2
+      },
+      "output": "Positive012",
+      "decision": "",
+      "elapsed_seconds": 5.249999999999999,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_015_t005.25s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 16,
+      "line": 10,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 10,
+        "i": 3
+      },
+      "output": "Positive012",
+      "decision": "",
+      "elapsed_seconds": 5.599999999999999,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_016_t005.60s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 17,
+      "line": 10,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 4.",
+      "variables": {
+        "n": 10,
+        "i": 3
+      },
+      "output": "Positive012",
+      "decision": "TRUE",
+      "elapsed_seconds": 5.949999999999998,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_017_t005.95s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 18,
+      "line": 11,
+      "kind": "condition",
+      "code": "if (i == 5) {",
+      "explanation": "Evaluate i == 5. Result: FALSE.",
+      "variables": {
+        "n": 10,
+        "i": 3
+      },
+      "output": "Positive012",
+      "decision": "FALSE",
+      "elapsed_seconds": 6.299999999999998,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_018_t006.30s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 19,
+      "line": 14,
+      "kind": "output",
+      "code": "cout << i;",
+      "explanation": "Write '3' to standard output.",
+      "variables": {
+        "n": 10,
+        "i": 3
+      },
+      "output": "Positive0123",
+      "decision": "",
+      "elapsed_seconds": 6.649999999999998,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_019_t006.65s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 20,
+      "line": 10,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 10,
+        "i": 4
+      },
+      "output": "Positive0123",
+      "decision": "",
+      "elapsed_seconds": 6.999999999999997,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_020_t007.00s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 21,
+      "line": 10,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 5.",
+      "variables": {
+        "n": 10,
+        "i": 4
+      },
+      "output": "Positive0123",
+      "decision": "TRUE",
+      "elapsed_seconds": 7.349999999999997,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_021_t007.35s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 22,
+      "line": 11,
+      "kind": "condition",
+      "code": "if (i == 5) {",
+      "explanation": "Evaluate i == 5. Result: FALSE.",
+      "variables": {
+        "n": 10,
+        "i": 4
+      },
+      "output": "Positive0123",
+      "decision": "FALSE",
+      "elapsed_seconds": 7.699999999999997,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_022_t007.70s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 23,
+      "line": 14,
+      "kind": "output",
+      "code": "cout << i;",
+      "explanation": "Write '4' to standard output.",
+      "variables": {
+        "n": 10,
+        "i": 4
+      },
+      "output": "Positive01234",
+      "decision": "",
+      "elapsed_seconds": 8.049999999999997,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_023_t008.05s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 24,
+      "line": 10,
+      "kind": "loop_update",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Apply loop update: i++.",
+      "variables": {
+        "n": 10,
+        "i": 5
+      },
+      "output": "Positive01234",
+      "decision": "",
+      "elapsed_seconds": 8.399999999999997,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_024_t008.40s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 25,
+      "line": 10,
+      "kind": "loop_condition",
+      "code": "for (int i = 0; i < n; i++) {",
+      "explanation": "Check i < n: TRUE. Start iteration 6.",
+      "variables": {
+        "n": 10,
+        "i": 5
+      },
+      "output": "Positive01234",
+      "decision": "TRUE",
+      "elapsed_seconds": 8.749999999999996,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_025_t008.75s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 26,
+      "line": 11,
+      "kind": "condition",
+      "code": "if (i == 5) {",
+      "explanation": "Evaluate i == 5. Result: TRUE.",
+      "variables": {
+        "n": 10,
+        "i": 5
+      },
+      "output": "Positive01234",
+      "decision": "TRUE",
+      "elapsed_seconds": 9.099999999999996,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_026_t009.10s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 27,
+      "line": 12,
+      "kind": "break",
+      "code": "break;",
+      "explanation": "break terminates the nearest loop immediately.",
+      "variables": {
+        "n": 10,
+        "i": 5
+      },
+      "output": "Positive01234",
+      "decision": "BREAK",
+      "elapsed_seconds": 9.449999999999996,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_027_t009.45s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    },
+    {
+      "number": 28,
+      "line": 21,
+      "kind": "return",
+      "code": "return 0;",
+      "explanation": "Return from the current function; execution ends.",
+      "variables": {
+        "n": 10,
+        "i": 5
+      },
+      "output": "Positive01234",
+      "decision": "RETURN",
+      "elapsed_seconds": 9.799999999999995,
+      "arrays": {},
+      "array_focus": {},
+      "image": "output/scalar_demo/execution/frames/step_028_t009.80s.png",
+      "timestamp": "2026-12-29T10:29:41+00:00"
+    }
+  ]
+}
